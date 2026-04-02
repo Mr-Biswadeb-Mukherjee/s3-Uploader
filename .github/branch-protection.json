@@ -4,7 +4,8 @@
     "strict": true,
     "contexts": [
       "Go Security Checks",
-      "CodeQL Analysis",
+      "CodeQL Analysis (actions)",
+      "CodeQL Analysis (go)",
       "Semgrep Security Scan",
       "Trivy Dependency + Secret Scan"
     ]
