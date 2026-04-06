@@ -10,7 +10,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.22.11
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.98.0
 	github.com/spf13/cobra v1.10.2
-	google.golang.org/api v0.273.1
+	google.golang.org/api v0.274.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
